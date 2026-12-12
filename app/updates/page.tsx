@@ -3,6 +3,7 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Build an AI Updates: December 2026 Patch",
@@ -29,6 +30,7 @@ export default function UpdatesPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Updates" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <article className="prose-bai mt-8">

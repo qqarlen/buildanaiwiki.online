@@ -5,6 +5,7 @@ import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import PowerPlanner from "@/components/PowerPlanner";
 import { STARTING_CIRCUIT_WATTS } from "@/lib/parts";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Build an AI Power Planner: Circuit Check",
@@ -31,6 +32,7 @@ export default function PowerPlannerPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Power Planner" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <div className="mt-8"><PowerPlanner /></div>
 
       <article className="prose-bai mt-10">

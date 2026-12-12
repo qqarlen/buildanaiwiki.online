@@ -3,6 +3,7 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Build an AI vs Build an AI HACK — Which Roblox Game?",
@@ -42,6 +43,7 @@ export default function WhichGamePage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Which Game?" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <article className="prose-bai mt-8">

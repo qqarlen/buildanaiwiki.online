@@ -3,6 +3,7 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Build an AI Properties — Garage to 60-Rack Data Hall",
@@ -33,6 +34,7 @@ export default function PropertiesPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Properties" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <article className="prose-bai mt-8">

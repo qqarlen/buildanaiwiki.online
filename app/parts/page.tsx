@@ -7,6 +7,7 @@ import { PARTS as ALL_PARTS, COMPUTE_PARTS as CP } from "@/lib/parts";
 const TOTAL_COUNT = ALL_PARTS.length;
 const COMPUTE_COUNT = CP.length;
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Build an AI Parts List — Every GPU, CPU, Fan & PSU",
@@ -35,6 +36,7 @@ export default function PartsPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Parts" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <PartsTable />

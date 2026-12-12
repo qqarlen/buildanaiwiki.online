@@ -5,6 +5,7 @@ import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import BuildCalculator from "@/components/BuildCalculator";
 import { COMPUTE_PARTS } from "@/lib/parts";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Build an AI Calculator — Compute & Cost",
@@ -31,6 +32,7 @@ export default function BuildCalculatorPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Build Calculator" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <div className="mt-8"><BuildCalculator /></div>
 
       <article className="prose-bai mt-10">

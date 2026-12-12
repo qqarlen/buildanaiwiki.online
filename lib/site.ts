@@ -8,8 +8,13 @@ export const SITE = {
   description:
     "Independent Build an AI (Roblox) wiki: working codes, every GPU and part with prices and compute, the garage-to-data-hall guide, power and heat systems, and free build calculators.",
   locale: "en_US",
-  // GA4 measurement ID — placeholder until the owner supplies the real ID.
-  gaId: process.env.NEXT_PUBLIC_GA_ID ?? "",
+  // Analytics via Google Tag Manager container GTM-WQW47XG2 (provided by the owner 2026-12-12).
+  // The container's GA4 config tag is measurement ID G-24WFT4C6QT.
+  // SPA note: client-side route changes are tracked via the container's historyChange trigger.
+  // Do NOT add a manual page_view on route change: it double-counts.
+  // "GTM-*" loads gtm.js, "G-*" loads gtag/js directly. Overridable via NEXT_PUBLIC_GA_ID.
+  // Inlined at build time: changing it requires a rebuild (`npm run deploy`).
+  gaId: process.env.NEXT_PUBLIC_GA_ID ?? "GTM-WQW47XG2",
   game: {
     name: "Build an AI",
     developer: "dog go brrrrr",

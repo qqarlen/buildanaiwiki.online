@@ -5,6 +5,8 @@ import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import CodePill from "@/components/CodePill";
 import { ACTIVE_CODES, CODES_LAST_CHECKED, EXPIRED_CODES } from "@/lib/codes";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
+import { AdsterraSmartlink } from "@/components/AdsterraSmartlink";
 
 export const metadata: Metadata = {
   title: "Build an AI Codes (December 2026)",
@@ -39,6 +41,7 @@ export default function CodesPage() {
       />
 
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <article className="prose-bai mt-8">
@@ -161,7 +164,11 @@ export default function CodesPage() {
           official Discord announcements channel is consistently named
           by trackers as the first place codes appear, followed by the developer&apos;s Roblox group. We check
           the major trackers daily and note when a new string appears across at least two of them; single-source
-          codes with no stated reward do not go on this page.
+          codes with no stated reward do not go on this page. When you are done claiming codes, the{" "}
+          <AdsterraSmartlink className="text-arcane-700 font-bold hover:underline">
+            free Roblox game hub
+          </AdsterraSmartlink>{" "}
+          lists other builder titles worth a look.
         </p>
       </article>
 

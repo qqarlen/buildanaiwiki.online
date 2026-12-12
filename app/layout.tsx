@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { AdsterraNativeBanner } from "@/components/AdsterraNativeBanner";
 import { AdsterraSocialBar } from "@/components/AdsterraSocialBar";
 import { AdsterraBannerMobile } from "@/components/AdsterraBannerMobile";
-import { AdsterraPopunder } from "@/components/AdsterraPopunder";
 import { ADSTERRA_ENABLED } from "@/lib/adsterra";
 import { SITE } from "@/lib/site";
 import "./globals.css";
@@ -66,12 +64,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <Header />
-        {ADSTERRA_ENABLED && <AdsterraNativeBanner />}
+        {/* Scheme A: mobile 320x50 below header; desktop 728x90 + native live in each page body. */}
         {ADSTERRA_ENABLED && <AdsterraBannerMobile />}
         <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
         <Footer />
+        {/* Scheme A: one Social Bar per page, at body end. No sidebar, no popunder. */}
         {ADSTERRA_ENABLED && <AdsterraSocialBar />}
-        {ADSTERRA_ENABLED && <AdsterraPopunder />}
       </body>
     </html>
   );

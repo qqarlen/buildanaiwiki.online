@@ -5,6 +5,8 @@ import { ACTIVE_CODES, CODES_LAST_CHECKED } from "@/lib/codes";
 import { PARTS, COMPUTE_PARTS } from "@/lib/parts";
 import LiveStats from "@/components/LiveStats";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
+import { AdsterraSmartlink } from "@/components/AdsterraSmartlink";
 
 export const metadata: Metadata = {
   title: "Build an AI Wiki — Codes, Parts, Systems & Tools",
@@ -93,6 +95,7 @@ export default function Home() {
       </div>
 
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       {/* Free tools — the bookmark / return-visit engine. */}
       <section className="mt-12">
@@ -229,7 +232,12 @@ export default function Home() {
           code can only be claimed once per account. If a string fails, check the letter case, confirm you are in
           the garage-builder game rather than the [HACK] version, and try a fresh server before deciding the
           code is finished. Our codes page records which trackers currently list each string and where they
-          disagree, so you can make that judgement with the evidence in front of you.
+          disagree, so you can make that judgement with the evidence in front of you. Planning a longer
+          session? The{" "}
+          <AdsterraSmartlink className="text-arcane-700 font-bold hover:underline">
+            Roblox games hub
+          </AdsterraSmartlink>{" "}
+          is a quick way to line up what to play next.
         </p>
         <p>
           Finally, remember that this site is a fan project. Nothing here changes your account, purchases items
