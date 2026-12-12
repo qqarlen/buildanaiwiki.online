@@ -1,0 +1,49 @@
+{
+  "lastChecked": "2026-12-12",
+  "active": [
+    {
+      "code": "20KCCU",
+      "reward": "1 GPU Crate (random graphics card)",
+      "added": "2026-12-09",
+      "sources": ["beebom", "games.gg", "dexerto", "buildanai.org", "robloxtools"],
+      "consensus": "4 sources list as active; New Game Scout (Dec 10) flags unconfirmed"
+    },
+    {
+      "code": "GARAGE",
+      "reward": "2x Cash for 10 minutes",
+      "added": "2026-12-09",
+      "sources": ["beebom", "games.gg", "dexerto", "buildanai.org", "robloxtools"],
+      "consensus": "4 sources list as active; New Game Scout (Dec 10) flags unconfirmed"
+    },
+    {
+      "code": "OVERCLOCK",
+      "reward": "2x Training for 10 minutes",
+      "added": "2026-12-09",
+      "sources": ["beebom", "games.gg", "dexerto", "buildanai.org", "robloxtools"],
+      "consensus": "4 sources list as active; New Game Scout (Dec 10) flags unconfirmed"
+    },
+    {
+      "code": "DESERT",
+      "reward": "2x Cash for 10 minutes",
+      "added": "2026-12-11",
+      "sources": ["mrguider", "progameguides"],
+      "consensus": "2 independent sources (MrGuider Dec 11, Pro Game Guides Dec 11) list as active with matching reward; not in-game tested by this site"
+    },
+    {
+      "code": "SANDSTORM",
+      "reward": "2x Training for 10 minutes",
+      "added": "2026-12-11",
+      "sources": ["mrguider", "progameguides"],
+      "consensus": "2 independent sources (MrGuider Dec 11, Pro Game Guides Dec 11) list as active with matching reward; not in-game tested by this site"
+    },
+    {
+      "code": "40KCCU",
+      "reward": "2 GPU Crates (2x 1 GPU Crate)",
+      "added": "2026-12-11",
+      "sources": ["mrguider", "progameguides"],
+      "consensus": "2 independent sources (MrGuider Dec 11, Pro Game Guides Dec 11) list as active with matching reward; milestone code alongside the Desert event"
+    }
+  ],
+  "expired": [],
+  "notes": "Code system launched around 8 December 2026 — no expired codes recorded yet. Codes are case-sensitive. Redeem via Settings (M) > GAME > Enter a code > REDEEM."
+}

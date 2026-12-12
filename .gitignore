@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*
+_bai_*.json
+_bai_*.txt
+_cf_zone.json
+_probe_*.html
+_mobile_*
+_tmp/
+.wrangler/
+*.tsbuildinfo
