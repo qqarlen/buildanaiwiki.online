@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const FAQS = [
   { q: "Which Build an AI has the garage and the 60-rack data hall?", a: <>The newer game by <strong>dog go brrrrr</strong>, released November 14, 2026, place ID <strong>125668991074299</strong>. You assemble a PC by hand, train an AI, chase an S grade and expand into a liquid-cooled data hall.</> },
   { q: "Which Build an AI lets you hack other players?", a: <>The older <strong>Build an AI [💻 HACK]</strong> by Lucky Loop, released July 16, 2026, place ID <strong>84637477108843</strong>. That game has skill points, USB cash-stealing, a firewall defence, a smuggler&apos;s cave and rebirth into AI v2, v3 and v4.</> },
-  { q: "Do codes from one game work in the other?", a: <>No. The two experiences have separate code systems. The three December 2026 codes on our <Link href="/codes">codes page</Link> belong to the garage-builder game. A code list for the [HACK] game will not work here.</> },
+  { q: "Do codes from one game work in the other?", a: <>No. The two experiences have separate code systems. The December 2026 codes on our <Link href="/codes">codes page</Link> belong to the garage-builder game. A code list for the [HACK] game will not work here.</> },
   { q: "How can I tell which game a video shows?", a: <>Look at the first minute. If someone is carrying boxes into a garage and fitting individual fans and cables by hand, it is dog go brrrrr&apos;s game. If the player starts with a laptop, buys servers and GPUs from a menu, and walks over to another player&apos;s base to insert a USB, it is the Lucky Loop [HACK] game.</> },
   { q: "Which one is this wiki about?", a: <>Only the garage-builder game by dog go brrrrr. Everything here — parts, circuits, temperature, properties, codes and tools — is written for place ID 125668991074299. We mention the other game solely to stop cross-game confusion.</> },
   { q: "Can I play both?", a: <>Yes. They are separate Roblox experiences and can be favourited independently. Use the developer name under the title to keep them straight.</> },
@@ -31,7 +31,7 @@ const ROWS: [string, string, string][] = [
   ["Main loop", "Fit parts → plug in → train → earn → expand", "Buy servers and GPUs → train → rebirth"],
   ["Other players", "Share the server, cannot touch your build", "Can hack your cash; you defend with a wrench"],
   ["Signature systems", "Breaker circuits, room heat, tests and S grade, 60 liquid-cooled racks", "Skill points (Money/Hacking/Security), smuggler&apos;s cave, AI v2/v3/v4, offline earnings"],
-  ["December 2026 codes", "40KCCU, DESERT, SANDSTORM, 20KCCU, GARAGE, OVERCLOCK", "Free crates and a free respec for joining the group"],
+  ["December 2026 codes", "80KCCU, 40KCCU, DESERT, SANDSTORM, 20KCCU, GARAGE, OVERCLOCK", "Free crates and a free respec for joining the group"],
 ];
 
 export default function WhichGamePage() {

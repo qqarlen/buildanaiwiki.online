@@ -4,6 +4,7 @@ import { SITE, TOOL_PAGES, POPULAR_PAGES } from "@/lib/site";
 import { ACTIVE_CODES, CODES_LAST_CHECKED } from "@/lib/codes";
 import { PARTS, COMPUTE_PARTS } from "@/lib/parts";
 import LiveStats from "@/components/LiveStats";
+import FaqSection, { faqJsonLd } from "@/components/FaqSection";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
 import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 import { AdsterraSmartlink } from "@/components/AdsterraSmartlink";
@@ -39,6 +40,16 @@ const FEATURES = [
     title: "Two Games, One Name",
     desc: " dog go brrrrr's garage builder and Lucky Loop's [HACK] game share a name. We show the place IDs, release dates and mechanics side by side so you never redeem a code in the wrong game.",
   },
+];
+
+// Homepage FAQ — answers the code-intent queries that GSC shows landing here
+// ("build an ai code", "build an ai codes", "roblox build an ai"). Facts are the
+// same verified values used on the /codes page and data/codes.json.
+const HOME_FAQS = [
+  { q: "What are the current Build an AI codes?", a: <>On {CODES_LAST_CHECKED} we track {ACTIVE_CODES.length} listed codes: 80KCCU, 40KCCU, DESERT, SANDSTORM, 20KCCU, GARAGE and OVERCLOCK. They grant GPU Crates, a marble statue of your avatar, and ten-minute 2x Cash or 2x Training boosts. The first wave (20KCCU, GARAGE, OVERCLOCK) was listed as active by multiple trackers but flagged unconfirmed on December 10; the December 11 wave (40KCCU, DESERT, SANDSTORM) has two-source agreement; the December 15 wave (80KCCU) is confirmed by four trackers. Treat all seven as listed rather than guaranteed — read the full notes on the <Link href="/codes">codes page</Link>.</> },
+  { q: "How do I redeem a Build an AI code?", a: <>Press <strong>M</strong> in game (or open the Settings gear), choose the <strong>GAME</strong> tab, paste the code, and click <strong>REDEEM</strong>. Codes are case-sensitive — copy and paste instead of typing. A code works once per account, and it must be the garage-builder game by dog go brrrrr, not the separately named [HACK] version.</> },
+  { q: "How do I start Build an AI on Roblox?", a: <>Open the game, carry the parts into your garage and fit the six starter pieces into the tower by hand, run the power and network cables, then wake your model in the Terminal (T key). The step-by-step is on the <Link href="/beginner-guide">beginner guide</Link>, and the parts and rewards are on <Link href="/codes">codes</Link> and <Link href="/parts">parts</Link>.</> },
+  { q: "Do Build an AI codes give Robux?", a: <>No. The listed codes only grant in-game rewards: GPU Crates that drop a random graphics card, and timed 2x Cash or 2x Training boosts. Anything promising free Robux or limited items is not a real code from this game.</> },
 ];
 
 export default function Home() {
@@ -196,6 +207,32 @@ export default function Home() {
           shown in the footer, and every page links back to the sources it relies on.
         </p>
       </article>
+
+      <article className="prose-bai mt-10">
+        <h2>Build an AI codes and rewards at a glance</h2>
+        <p>
+          The code system only appeared in early December 2026, so there is no long history to read into. As
+          of {CODES_LAST_CHECKED} we track {ACTIVE_CODES.length} listed codes: <code>40KCCU</code> and{" "}
+          <code>20KCCU</code> award GPU Crates, while <code>GARAGE</code>, <code>DESERT</code> and{" "}
+          <code>OVERCLOCK</code> / <code>SANDSTORM</code> grant ten-minute 2x Cash or 2x Training boosts.
+          The first three strings were listed as active by several trackers and then flagged unconfirmed by
+          one careful outlet on December 10; the December 11 wave has two-source agreement but has not been
+          redeemed in-game by us. We keep every string visible and label them listed rather than guaranteed.
+          The full table, reward details and the source disagreement are on the{" "}
+          <Link href="/codes">codes page</Link>, and the parts a crate can drop are in the{" "}
+          <Link href="/parts">parts database</Link>.
+        </p>
+        <p>
+          Redemption is the same for all of them: press <strong>M</strong> for Settings, open the GAME tab,
+          paste the code and click REDEEM. Codes are case-sensitive and each works once per account. If a
+          code fails, check the letter case, make sure you are in dog go brrrrr&apos;s game and not the
+          separately named [HACK] version, and try a fresh server before assuming it has expired. New strings
+          surface first in the developer&apos;s Discord announcements, which is why the codes page is checked
+          daily.
+        </p>
+      </article>
+
+      <FaqSection faqs={HOME_FAQS} title="Build an AI questions, answered" />
 
 <article className="prose-bai mt-10">        <h2>Reading the game's numbers honestly</h2>
         <p>

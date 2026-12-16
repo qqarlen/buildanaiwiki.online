@@ -8,7 +8,7 @@ import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 export const metadata: Metadata = {
   title: "Build an AI Updates: December 2026 Patch",
   description:
-    "All documented Build an AI updates for December 2026: the code system launch, heat and cooling rebalance, storage gate, Desert event and the six listed codes.",
+    "All documented Build an AI updates for December 2026: the code system launch, heat and cooling rebalance, storage gate, Desert event and the seven listed codes.",
   alternates: { canonical: "/updates" },
 };
 
@@ -16,7 +16,7 @@ const FAQS = [
   { q: "What is the latest Build an AI update?", a: <>The official game description was updated on December 12, 2026 to advertise a desert land purchase, an architect and a crew that build your largest data center yet. An event named &quot;UPD + Out in the Desert&quot; was announced for December 11 at 17:00 UTC.</> },
   { q: "What did the December 2026 balance patch change?", a: <>Documented changes: high-tier chips run hotter, cooling parts gained stronger stats, rebirth thresholds rose slightly, a task tier is gated behind more storage, the Neural Core got a small top-tier buff, three codes were added, and winter skins plus bug fixes shipped.</> },
   { q: "How did the patch change the meta?", a: <>A single-source wiki reports that glass-cannon builds went from top income but risky idle to unusable idle, while balanced builds got stronger. High-tier heat now needs high-tier cooling. Treat this as community-reported until more sources confirm it.</> },
-  { q: "What are the new codes?", a: <>The December 11 wave added 40KCCU (2 GPU Crates), DESERT (2x Cash for 10 minutes) and SANDSTORM (2x Training for 10 minutes), agreed on by MrGuider and Pro Game Guides. The earlier three are 20KCCU (1 GPU Crate), GARAGE and OVERCLOCK, which one tracker flagged unconfirmed on December 10 — see the <Link href="/codes">codes page</Link> for the full source notes.</> },
+  { q: "What are the new codes?", a: <>The December 11 wave added 40KCCU (2 GPU Crates), DESERT (2x Cash for 10 minutes) and SANDSTORM (2x Training for 10 minutes), agreed on by MrGuider and Pro Game Guides. The December 15 wave added 80KCCU (marble statue of your avatar), confirmed by four trackers (Beebom, Dexerto, ClaimCodes, StealthyGaming). The earlier three are 20KCCU (1 GPU Crate), GARAGE and OVERCLOCK, which one tracker flagged unconfirmed on December 10 — see the <Link href="/codes">codes page</Link> for the full source notes.</> },
   { q: "Did the patch change rebirth?", a: <>Cash thresholds were reported to rise by roughly five percent. Rebirth belongs to the garage-builder game&apos;s progression here; the AI v2/v3/v4 rebirth system people often mention belongs to the [HACK] game.</> },
   { q: "When is the next update?", a: <>The game received updates on December 9, 11 and 12, 2026, so the current cadence is fast. The official Roblox page and the developer&apos;s Discord announcements are the first places new versions appear.</> },
 ];
@@ -59,6 +59,16 @@ export default function UpdatesPage() {
           &quot;UPD + Out in the Desert&quot; event listed for December 11, 2026 at 17:00 UTC. The cost of land,
           the architect&apos;s fee and whether the site is a permanent building are not published — we will not
           guess them. Our <Link href="/properties">properties guide</Link> flags the same unknowns.
+        </p>
+
+        <h2>December 15 — third code wave: 80KCCU</h2>
+        <p>
+          Four trackers (Beebom, Dexerto, ClaimCodes, StealthyGaming — all publishing on December 15) list{" "}
+          <code>80KCCU</code> as active, rewarding a marble statue of your own avatar. This is the third CCU
+          milestone in the 20K&nbsp;→&nbsp;40K&nbsp;→&nbsp;80K pattern and the first non-crate reward in the
+          milestone series. As with the earlier waves, neither we nor those outlets document an in-game
+          redemption, so it is listed rather than verified; see the <Link href="/codes">codes page</Link> for the
+          live status.
         </p>
 
         <h2>December 9–10 — code system goes live</h2>

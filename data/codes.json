@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-12",
+  "lastChecked": "2026-12-16",
   "active": [
     {
       "code": "20KCCU",
@@ -42,8 +42,15 @@
       "added": "2026-12-11",
       "sources": ["mrguider", "progameguides"],
       "consensus": "2 independent sources (MrGuider Dec 11, Pro Game Guides Dec 11) list as active with matching reward; milestone code alongside the Desert event"
+    },
+    {
+      "code": "80KCCU",
+      "reward": "Marble statue of your own avatar",
+      "added": "2026-12-15",
+      "sources": ["beebom", "dexerto", "claimcodes", "stealthygaming"],
+      "consensus": "4 independent sources (Beebom Dec 15, Dexerto Dec 15, ClaimCodes Dec 15, StealthyGaming) list as active with matching reward; CCU milestone code"
     }
   ],
   "expired": [],
-  "notes": "Code system launched around 8 December 2026 — no expired codes recorded yet. Codes are case-sensitive. Redeem via Settings (M) > GAME > Enter a code > REDEEM."
+  "notes": "Code system launched around 8 December 2026 — no expired codes recorded yet. Codes are case-sensitive. Redeem via Settings (M) > GAME > Enter a code > REDEEM. 80KCCU (Dec 15) is the newest CCU-milestone code, confirmed by four independent trackers as of 16 December."
 }
