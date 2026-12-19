@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/beginner-guide", priority: 0.85, freq: "weekly" },
     { path: "/guide", priority: 0.85, freq: "weekly" },
     { path: "/properties", priority: 0.85, freq: "weekly" },
+    { path: "/rocket-program", priority: 0.9, freq: "daily" },
     { path: "/updates", priority: 0.8, freq: "daily" },
     { path: "/gamepasses", priority: 0.75, freq: "weekly" },
     { path: "/about", priority: 0.4, freq: "monthly" },

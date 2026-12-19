@@ -22,7 +22,7 @@ export const SITE = {
     groupUrl: "",
     discordUrl: "",
     released: "November 14, 2026",
-    currentUpdate: "Out in the Desert",
+    currentUpdate: "The Rocket Program",
     placeId: 125668991074299,
     universeId: 10776505075,
   },
@@ -60,6 +60,7 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { href: "/beginner-guide", label: "Beginner Guide" },
       { href: "/guide", label: "Systems Guide" },
+      { href: "/rocket-program", label: "Rocket Program" },
       { href: "/updates", label: "Updates" },
     ],
   },

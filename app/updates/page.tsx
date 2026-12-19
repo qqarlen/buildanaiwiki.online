@@ -8,7 +8,7 @@ import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 export const metadata: Metadata = {
   title: "Build an AI Updates: December 2026 Patch",
   description:
-    "All documented Build an AI updates for December 2026: the code system launch, heat and cooling rebalance, storage gate, Desert event and the seven listed codes.",
+    "All December 2026 Build an AI updates: the code launch, heat rebalance, storage gate, Rocket Program event and the seven listed codes.",
   alternates: { canonical: "/updates" },
 };
 
@@ -39,6 +39,18 @@ export default function UpdatesPage() {
           November 14, 2026, there is only a short update history — but December already brought the code
           system, a balance patch and a desert expansion. Each entry below states its source strength; a
           single community wiki is labelled as such.
+        </p>
+
+        <h2>December 19 — the Rocket Program event</h2>
+        <p>
+          The developer created a new Roblox event listing on December 16 titled &quot;The Rocket
+          Program,&quot; with the subtitle &quot;Build a rocket.&quot; The listing opens December 19 at
+          17:00 UTC and runs until December 21 at 08:00 UTC. It introduces six new systems: a launch range
+          behind the desert site, a crew of engineers led by chief engineer Rhea, an in-person supplier
+          system, a six-section rocket build with a careful-or-rushed pacing choice, an engine test fire
+          with hidden faults, and the return of Contracts for renting out spare compute from the Mail app.
+          A third listing slot titled &quot;??&quot; is scheduled for December 26. Full details and the
+          unknowns are on the <Link href="/rocket-program">Rocket Program page</Link>.
         </p>
 
         <h2>December 11 — second code wave with the Desert event</h2>
