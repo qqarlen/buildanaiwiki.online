@@ -8,14 +8,14 @@ import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 export const metadata: Metadata = {
   title: "Build an AI Rocket Program: Dec 19 Event",
   description:
-    "The Rocket Program event in Build an AI: launch range, six rocket sections, engineer Rhea, suppliers, test fire and contracts, with the Dec 19 listing window.",
+    "The Rocket Program event in Build an AI: launch range, six-section rocket build, engineer Rhea, suppliers, test fire and contracts, with the Dec 19 window.",
   alternates: { canonical: "/rocket-program" },
 };
 
 const FAQS = [
   { q: "When does the Rocket Program event start and end?", a: <>The developer&apos;s Roblox listing opens Saturday, Dec 19, 2026 at 17:00 UTC (12 PM ET / 9 AM PT) and runs until Monday, Dec 21 at 08:00 UTC (3 AM ET). The listing was created Dec 16 at 07:55 UTC and last edited 53 minutes later.</> },
   { q: "What does the Rocket Program add to Build an AI?", a: <>Six systems: a launch range behind your desert site, a crew of engineers led by chief engineer Rhea, an in-person supplier system, a six-section rocket build, an engine test fire with hidden faults, and the return of Contracts for renting out spare compute from your Mail app.</> },
-  { q: "Is the Rocket Program permanent or event-only?", a: <>The listing is event-flavoured (a dated listing window, not an always-on update), but the systems it introduces — launch range, Rhea, suppliers, contracts — are likely to stay after the event closes. The official description has not yet been updated to advertise them; watch the API snapshot on our <Link href="/updates">updates page</Link> for the transition to confirmed.</> },
+  { q: "Is the Rocket Program permanent or event-only?", a: <>The listing is event-flavoured (a dated listing window, not an always-on update), but the systems it introduces — launch range, Rhea, suppliers, contracts — are likely to stay after the event closes. The official description still shows the desert line plus five older lines, with no rocket yet; that snapshot is current as of the December 20 API check. Watch the API snapshot on our <Link href="/updates">updates page</Link> for the transition to confirmed.</> },
   { q: "What is the next event after the Rocket Program?", a: <>The developer&apos;s listing page shows a third slot titled &quot;??&quot; opening Saturday, Dec 26, 2026 at 17:00 UTC and closing Dec 28 at 08:00 UTC. Content is unannounced.</> },
   { q: "Do I need to own the desert land to join?", a: <>The launch range is described as a purchase &quot;behind your desert site,&quot; which implies the Desert expansion (added Dec 11) is the prerequisite. The exact cost is not published — check the in-game Browser for the current figure before you save toward it.</> },
   { q: "What are the new codes for the Rocket Program?", a: <>No new code strings have been announced for the Rocket Program as of Dec 19. The current active set is the seven codes listed on our <Link href="/codes">codes page</Link>, including 80KCCU. Follow the developer&apos;s Discord announcements channel for the earliest public signal of a new wave.</> },
@@ -109,10 +109,10 @@ export default function RocketProgramPage() {
           transcription of the developer&apos;s own words, not a community report. What is not published:
           the launch range&apos;s price, the engineer crew&apos;s exact roles, the supplier catalogue, the
           six section names, the hidden-fault list, and whether the event-exclusive parts persist after
-          December 21. The official game description on the Roblox page still reads as of the December 12
-          snapshot — the desert line plus five older lines — with no rocket yet. A changed description plus
-          a new name tag is the signal that the event has transitioned to a confirmed game feature; until
-          then, treat the Rocket Program as event content that may or may not stay.
+          December 21. The official game description on the Roblox page still reads as of the December 20
+          API check — the desert line plus five older lines — with no rocket yet. A changed description
+          plus a new name tag is the signal that the event has transitioned to a confirmed game feature;
+          until then, treat the Rocket Program as event content that may or may not stay.
         </p>
 
         <h2>How this fits the December arc</h2>

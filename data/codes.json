@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-20",
   "active": [
     {
       "code": "20KCCU",
@@ -48,7 +48,7 @@
       "reward": "Marble statue of your own avatar",
       "added": "2026-12-15",
       "sources": ["beebom", "dexerto", "claimcodes", "stealthygaming"],
-      "consensus": "4 independent sources (Beebom Dec 15, Dexerto Dec 15, ClaimCodes Dec 15, StealthyGaming) list as active with matching reward; CCU milestone code. Dec 17 sweep: beebom still lists all 7; dexerto Dec 15 changed DESERT/SANDSTORM reward wording to 15 min (single-source drift, no flip); robloxtools Dec 14 snapshot predates 80KCCU; newgamescout Dec 17 marks all 7 'may have expired' (negative evidence, no flip). No new codes found."
+      "consensus": "4 independent sources (Beebom Dec 15, Dexerto Dec 15, ClaimCodes Dec 15, StealthyGaming) list as active with matching reward; CCU milestone code. Dec 18 sweep: beebom Dec 15 lists all 7; dexerto Dec 15 lists 7 with 15-min wording for DESERT/SANDSTORM (single-source drift vs beebom/games.gg 10min, no flip); robloxtools blocked by Cloudflare (last readable Dec 14 lists 6, 80KCCU predating snapshot); newgamescout Dec 17 marks all 7 'may have expired' (negative evidence, no flip). No new codes found; 80KCCU still the newest."
     }
   ],
   "expired": [],
