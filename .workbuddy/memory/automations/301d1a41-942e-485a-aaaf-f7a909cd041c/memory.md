@@ -144,3 +144,14 @@ name=`Build an AI` | updated=`2026-12-22T07:46:07.903Z` | playing=53425 | visits
 - B 段 WebSearch（7d 窗口）：无新码、无新建筑/系统/区域信号；命中项全部为 Roblox 平台级 Build 工具新闻或旧攻略快照（vgtimes Dec 16 / bloxcodehub Dec 16 / pockettactics Dec 15 / thespike.gg Dec 16），均不触发建页。
 - 观察：①CCU 85.9K 创新高（前序 81.7K），距 100K 里程碑更近，下一波码（100KCCU/200KCCU）概率极高；②Rocket Program 活动 12-19 17:00 UTC 开始（北京时间 12-20 01:00），活动 39 小时，12-21 08:00 UTC 结束；③12-26 ??? 活动待观察；④description 无新 NEW 章节，C 段未触发建页。
 - 部署：无代码改动（仅 lastChecked 字段更新），未跑 deploy-cf。git push 前已清代理。
+
+## 2026-12-24 19:00 GMT+8
+
+- codes：指定 5 源（beebom Dec 15 / games.gg Dec 22 / dexerto Dec 15 / robloxtools Dec 14 / newgamescout Dec 17）+ WebSearch 补充（games.gg/zh Dec 22 / funsoft.app Dec 22 / gachapocket Dec 18 / getrobloxcodes Dec 22）确认现役 7 码共识（20KCCU/GARAGE/OVERCLOCK/DESERT/SANDSTORM/40KCCU/80KCCU），无新增码，无降级 → 仅更新 lastChecked 12-23→12-24，不改代码不部署。beebom/games.gg/dexerto 三源双确认 7 码 active；robloxtools Dec 14 快照（80KCCU 前于快照，滞后）；newgamescout Dec 17 把 7 码全标 "may have expired"（消极证据，不翻案）；dexerto Dec 15 把 DESERT/SANDSTORM 写成 15min，与 beebom/games.gg 的 10min 冲突，按历史定案维持 10min 不翻案。
+- 官方 API：name = `Build an AI`（`[UPD]` 标签维持消失，稳定期）；updated = `2026-12-24T10:04:41.55Z`（前序 `2026-12-23T09:44:33.035Z`，前移 ~24.3 小时，静默重发布）；playing = 43,693（前序 49,009，-10.8%）；visits = 49,231,800（前序 46,397,623，+6.1%）；favoritedCount = 184,560（前序 178,076，+3.6%，持续创新高）。description 仍只有 5 旧章节 + 1 🏜️ NEW 沙漠地产章节，无新 NEW 章节 = C 段不触发建页。
+- B 段 WebSearch（7d 窗口）：无新码、无新建筑/系统/区域信号。命中项：①Roblox 平台级新闻（Customuse/Flowstate 收购、Build 工具美国开放）与 BAI 游戏本体无关 ②roblox-game-finder Dec 24 快照（CCU 33.3K / 峰值 60.5K / favorites 183.6K）无新信息 ③thestar.com.my Dec 24 Build 工具新闻，与 BAI 无关。均不触发建页。
+- 观察：①CCU 43.7K 持平稳定期（较 12-19 Rocket 峰值 85.9K 回落 -49%），favorited 184.6K 持续创新高（+3.6%）；②12-26 17:00 UTC ??? 活动（上轮记录）距今 2 天，盯是否已上线或预告；③codes 日检继续是生命线，下一波码（100KCCU/200KCCU）概率高；④description 无新 NEW 章节，C 段未触发建页。
+- 部署：无代码改动（仅 lastChecked 字段更新），未跑 deploy-cf。
+
+### 本条基线（供下次 diff）
+name=`Build an AI` | updated=`2026-12-24T10:04:41.55Z` | playing=43693 | visits=49231800 | favorited=184560 | active codes=7
