@@ -38,6 +38,20 @@ export default function PropertiesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <article className="prose-bai mt-8">
+        <div className="mb-8 rounded-xl border border-arcane-100 bg-arcane-50 p-5">
+          <h2 className="text-lg font-extrabold text-slate-900 border-b border-arcane-200 pb-2 mb-3">Rack nodes, quick answer</h2>
+          <div className="space-y-3 text-slate-700 text-sm leading-relaxed">
+            <div>
+              <strong>What is a rack node?</strong> A node is the machine that slides into a bay in a Corbel R4 rack; the rack itself is the cabinet bolted to one of the marked floor squares. Each small-warehouse node uses two CPUs, three cooling units, three ECC memory sticks and two hot-swap power supplies.
+            </div>
+            <div>
+              <strong>Where do I place it?</strong> Place a Corbel R4 rack on one of the eight marked squares labelled A1–A4 or B1–B4 in the small warehouse, then slide the node into a bay. Hand-build one Corbel N4 first to unlock preassembled nodes in the shop.
+            </div>
+            <div>
+              <strong>Do I need more cooling?</strong> Big-warehouse and data-hall racks use liquid-cooled R4L units and require a Coolant Hose hookup before they run properly. Check the <Link href="/guide#heat">cooling section</Link> before you move.
+            </div>
+          </div>
+        </div>
         <p>
           The property ladder is the visible spine of Build an AI. Each building changes what you can fit, how
           you cool it and how much power you need. This page maps the whole climb, from the starter garage to

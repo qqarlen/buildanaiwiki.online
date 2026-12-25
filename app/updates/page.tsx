@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const FAQS = [
-  { q: "What is the latest Build an AI update?", a: <>The official game description was updated on December 12, 2026 to advertise a desert land purchase, an architect and a crew that build your largest data center yet. An event named &quot;UPD + Out in the Desert&quot; was announced for December 11 at 17:00 UTC.</> },
+  { q: "What is the latest Build an AI update?", a: <>The developer's Roblox listing adds &quot;UPD + Santa's Workshop&quot; on December 24, 2026: a North Pole data center with four gift-machine halls, elves, lost letters, four bells and Santa's numbered street parts, running until January 7, 2027. The earlier official description update (December 12) advertised a desert land purchase, an architect and a crew that build your largest data center yet.</> },
   { q: "What did the December 2026 balance patch change?", a: <>Documented changes: high-tier chips run hotter, cooling parts gained stronger stats, rebirth thresholds rose slightly, a task tier is gated behind more storage, the Neural Core got a small top-tier buff, three codes were added, and winter skins plus bug fixes shipped.</> },
   { q: "How did the patch change the meta?", a: <>A single-source wiki reports that glass-cannon builds went from top income but risky idle to unusable idle, while balanced builds got stronger. High-tier heat now needs high-tier cooling. Treat this as community-reported until more sources confirm it.</> },
   { q: "What are the new codes?", a: <>The December 11 wave added 40KCCU (2 GPU Crates), DESERT (2x Cash for 10 minutes) and SANDSTORM (2x Training for 10 minutes), agreed on by MrGuider and Pro Game Guides. The December 15 wave added 80KCCU (marble statue of your avatar), confirmed by four trackers (Beebom, Dexerto, ClaimCodes, StealthyGaming). The earlier three are 20KCCU (1 GPU Crate), GARAGE and OVERCLOCK, which one tracker flagged unconfirmed on December 10 — see the <Link href="/codes">codes page</Link> for the full source notes.</> },
@@ -39,6 +39,19 @@ export default function UpdatesPage() {
           November 14, 2026, there is only a short update history — but December already brought the code
           system, a balance patch and a desert expansion. Each entry below states its source strength; a
           single community wiki is labelled as such.
+        </p>
+
+        <h2>December 24 — Santa's Workshop Christmas event</h2>
+        <p>
+          The developer filled the December 26 &quot;??&quot; slot on the Roblox event page with a
+          Christmas event: <strong>UPD + Santa&apos;s Workshop</strong>. The listing opens December 24,
+          2026 at 21:33 UTC and is scheduled to run until January 7, 2027 at 19:00 UTC — a two-week
+          holiday window. It introduces a North Pole data center themed around a gift-delivery AI, four
+          halls to fill with gift machines, elves you can hire, lost letters to read, four bells tied to
+          exclusive prizes on your main base, and Santa visiting the street with numbered exclusive parts.
+          The published entry instruction is to finish your first AI model, then take the red door on the
+          street. Full details and the unknowns are on the{" "}
+          <Link href="/santas-workshop">Santa&apos;s Workshop page</Link>.
         </p>
 
         <h2>December 19 — the Rocket Program event</h2>

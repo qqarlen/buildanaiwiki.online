@@ -36,6 +36,20 @@ export default function BeginnerGuidePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <article className="prose-bai mt-8">
+        <div className="mb-8 rounded-xl border border-arcane-100 bg-arcane-50 p-5">
+          <h2 className="text-lg font-extrabold text-slate-900 border-b border-arcane-200 pb-2 mb-3">Before you start</h2>
+          <div className="space-y-3 text-slate-700 text-sm leading-relaxed">
+            <div>
+              <strong>Do I need to buy a CPU?</strong> No. The first CPU, Quill Q3, is already on the workbench. Later CPUs are bought through the Browser in the in-game shop, not from another player.
+            </div>
+            <div>
+              <strong>What does a Network Switch do?</strong> It adds four PC connections, but it does not add electricity. If you are adding more PCs, check the circuit limits first.
+            </div>
+            <div>
+              <strong>How do I make my machine cooler?</strong> Open the garage door and place Box Fans near the doorway. In bigger rooms, the Gale Glacier 30 air conditioner is the documented scalable option.
+            </div>
+          </div>
+        </div>
         <p className="lead">
           You start in a garage with a bare tower case, a pile of parts and a goal note on the wall. This
           guide walks the exact opening sequence documented by frame-by-frame gameplay analysis, then covers

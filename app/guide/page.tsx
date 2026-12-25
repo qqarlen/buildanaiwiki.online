@@ -13,6 +13,8 @@ export const metadata: Metadata = {
 };
 
 const FAQS = [
+  { q: "How do I use a Network Switch in Build an AI?", a: <>Open the Browser with B and buy a Network Switch from the Power section. Each switch adds four PC connections, but it does not increase your available wattage or stop a trip. If a circuit is already near its 1,800 W limit, hire the Electrician before adding more machines. The <Link href="/power-planner">Power Planner</Link> models both connections and circuit capacity.</> },
+  { q: "Where do I buy or get a CPU in Build an AI?", a: <>Starter Quill Q3 CPUs are already in your garage, on the workbench. Later CPUs are purchased through the in-game Browser (press B): desktop CPUs under Rigstock and server CPUs under the Servers tab. Check the <Link href="/parts">parts list</Link> for the published price, compute, and obtain fields for each CPU.</> },
   { q: "How do I reduce model test time?", a: <>Add more and stronger connected PCs — compute is the main lever documented by multiple guides. The GPU is the most influential part. The 299 Robux 2x Compute gamepass halves test time permanently. Heat and breaker trips undo the gain, so keep both under control.</> },
   { q: "How do I get an S grade?", a: <>Each generation sits a five-question test after its countdown. The official description says acing tests earns an S grade. Faster compute shortens training, but the test result depends on your model&apos;s progress — see the result screen for Smarts, Talk and Homework gains.</> },
   { q: "How does the Top models leaderboard work?", a: <>The Terminal shows your rank and the gap to the player above you (for example &quot;#19 … 140 Smarts ahead&quot;). Ranking up follows Smarts gained from tests and training. We do not publish a formula because none has been released.</> },
@@ -36,6 +38,17 @@ export default function GuidePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(FAQS)) }} />
 
       <article className="prose-bai mt-8">
+        <div className="mb-8 rounded-xl border border-arcane-100 bg-arcane-50 p-5">
+          <h2 className="text-lg font-extrabold text-slate-900 border-b border-arcane-200 pb-2 mb-3">Quick answers</h2>
+          <div className="space-y-3 text-slate-700 text-sm leading-relaxed">
+            <div>
+              <strong>How do I use a Network Switch?</strong> It adds four PC connections but no extra power. Open the Browser with B, buy it from the Power section, then run the <Link href="/power-planner">Power Planner</Link> before you add machines.
+            </div>
+            <div>
+              <strong>Where do I buy a CPU?</strong> The starter Quill Q3 is already on the workbench. Later CPUs come from the Browser: desktop CPUs in Rigstock and server CPUs under Servers. Exact prices and compute values are on the <Link href="/parts">parts page</Link>.
+            </div>
+          </div>
+        </div>
         <p>
           The game looks like a building simulator, but the real decisions happen in four systems that keep
           interacting with each other. Compute shortens training. Power and cooling limit how much compute you
