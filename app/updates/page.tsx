@@ -41,6 +41,27 @@ export default function UpdatesPage() {
           single community wiki is labelled as such.
         </p>
 
+        <h2>December 26 — Rocket Program confirmed in the official description</h2>
+        <p>
+          On December 26 the official Roblox description changed: a new line appeared —{" "}
+          <strong>&quot;🛰️ NEW: launch your own rocket and build a data center in space!&quot;</strong> — and the
+          game title picked up a rocket tag, changing from <code>Build an AI</code> to{" "}
+          <code>[UPD! 🚀] Build an AI</code>. This is the transition signal the{" "}
+          <Link href="/rocket-program">Rocket Program page</Link> was waiting for: the six systems introduced
+          during the December 19–21 event window (launch range, chief engineer Rhea, in-person suppliers, the
+          six-section rocket build, the engine test fire, and the return of Contracts) are now part of the
+          confirmed, permanent game description rather than event content that may or may not stay.
+          The specifics of the space data center (layout, costs, part list) are not published in the
+          description yet; the in-game card wins for any specific numbers.
+        </p>
+        <p>
+          At the same time, a new &quot;Mystery event&quot; — developer text &quot;Something new&quot; — opened on
+          the Roblox event page on December 26 at 17:00 UTC and runs until December 28 at 08:00 UTC. Content is
+          not yet announced. Santa&apos;s Workshop (opened December 24) is still live through the January 7
+          window, so two events overlap during this period. The <Link href="/santas-workshop">Santa&apos;s
+          Workshop page</Link> and the <Link href="/rocket-program">Rocket Program page</Link> cover both.
+        </p>
+
         <h2>December 24 — Santa's Workshop Christmas event</h2>
         <p>
           The developer filled the December 26 &quot;??&quot; slot on the Roblox event page with a

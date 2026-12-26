@@ -20,6 +20,7 @@
 | 2026-12-23 | 11 | 0/16 (+0) | 0 | sitemap lastDownloaded 停 12-20T16:20Z 连续 3 天未重抓（低频正常）；首页 inspection PASS/Submitted and indexed，lastCrawl 仍 12-18T15:10Z，canonical 正常。与 Day 10 完全持平。真实状态：首录 ≥1 稳定，sitemap 计数管道滞后。不升级 |
 | 2026-12-24 | 12 | 0/16 (+0) | 0 | sitemap lastDownloaded 停 12-20T16:20Z 连续 4 天未重抓（低频正常）；首页 inspection PASS/Submitted and indexed，lastCrawl 仍 12-18T15:10Z，canonical 正常。与 Day 11 完全持平。真实状态：首录 ≥1 稳定，sitemap 计数管道滞后。不升级 |
 | 2026-12-25 | 13 | 0/16 (+0) | 0 | sitemap lastDownloaded 停 12-20T16:20Z 连续 5 天未重抓（低频正常）；首页 inspection PASS/Submitted and indexed，lastCrawl 仍 12-18T15:10Z，canonical 正常。与 Day 12 完全持平。真实状态：首录 ≥1 稳定，sitemap 计数管道滞后。不升级 |
+| 2026-12-26 | 14 | 0/16 (+0) | 0 | **sitemap 昨日被重抓**（lastDownloaded 更新至 12-25T04:19Z，打破 5 天停滞）且 indexed 仍 0/16——此次为新鲜抓取数据，sitmap 计数管道滞后延续（与首页 inspection PASS 矛盾的已知现象）；首页 inspection PASS/Submitted and indexed，lastCrawl 仍 12-18T15:10Z，canonical 正常。真实状态：首录 ≥1 稳定。不升级 |
 
 ## 执行备注
 
@@ -41,3 +42,4 @@
 - 2026-12-23 Day 11：MCP 全程可用。数据与 Day 10 完全持平：sitemap indexed 0/16（lastDownloaded 停 12-20T16:20Z 连续 3 天），errors 0；首页 inspection PASS/Submitted and indexed（lastCrawl 12-18T15:10Z），canonical 正常。真实状态：首录 ≥1 稳定，sitemap 计数管道滞后。简报经 send_automation_result（未试 SendMessage，按既有结论）。
 - 2026-12-24 Day 12：MCP 全程可用。数据与 Day 11 完全持平：sitemap indexed 0/16（lastDownloaded 停 12-20T16:20Z 连续 4 天），errors 0；首页 inspection PASS/Submitted and indexed（lastCrawl 12-18T15:10Z），canonical 正常。真实状态：首录 ≥1 稳定，sitemap 计数管道滞后。简报经 send_automation_result（未试 SendMessage，按既有结论）。
 - 2026-12-25 Day 13：MCP 全程可用。数据与 Day 12 完全持平：sitemap indexed 0/16（lastDownloaded 停 12-20T16:20Z 连续 5 天），errors 0；首页 inspection PASS/Submitted and indexed（lastCrawl 12-18T15:10Z），canonical 正常。真实状态：首录 ≥1 稳定，sitemap 计数管道滞后。简报经 send_automation_result（未试 SendMessage，按既有结论）。
+- 2026-12-26 Day 14：MCP 全程可用。sitemap 昨日被重抓（lastDownloaded 12-25T04:19Z，打破 5 天停滞）但 indexed 仍 0/16（新鲜数据，计数管道滞后延续）；errors 0；首页 inspection PASS/Submitted and indexed（lastCrawl 12-18T15:10Z），canonical 正常。真实状态：首录 ≥1 稳定。简报经 send_automation_result（未试 SendMessage，按既有结论）。

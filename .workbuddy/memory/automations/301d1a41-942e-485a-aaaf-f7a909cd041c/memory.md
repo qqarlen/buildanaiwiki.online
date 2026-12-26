@@ -155,3 +155,16 @@ name=`Build an AI` | updated=`2026-12-22T07:46:07.903Z` | playing=53425 | visits
 
 ### 本条基线（供下次 diff）
 name=`Build an AI` | updated=`2026-12-24T10:04:41.55Z` | playing=43693 | visits=49231800 | favorited=184560 | active codes=7
+
+## 2026-12-25 19:00 GMT+8
+
+- codes：指定 5 源（beebom Dec 15 / games.gg Dec 22 / dexerto Dec 15 / robloxtools Dec 14 / newgamescout Dec 17）+ WebSearch 补充（tryhardguides Dec 24 / stealthygaming Dec 24 / games.gg-zh Dec 22 / bloxcodehub Dec 22 / getrobloxcodes Dec 24）确认现役 7 码共识（20KCCU/GARAGE/OVERCLOCK/DESERT/SANDSTORM/40KCCU/80KCCU），无新增码，无降级 → 仅更新 lastChecked 12-24→12-25，codes.json 不触发渲染变化。beebom/games.gg/dexerto 三源双确认 7 码 active；robloxtools Dec 14 快照（80KCCU 前于快照，滞后）；newgamescout Dec 17 把 7 码全标 "may have expired"（消极证据，不翻案）；getrobloxcodes Dec 24 只列旧 3 码（滞后快照，非 expired 列表）；dexerto Dec 15 + games.gg Dec 22 + bloxcodehub Dec 22 + tryhardguides Dec 24 共同把 DESERT/SANDSTORM 写成 15min，与 beebom/robloxtools 的 10min 冲突，按历史定案维持 10min 不翻案。
+- 官方 API：name = `Build an AI`（标签维持消失，稳定期）；updated = `2026-12-25T05:49:12.863Z`（前序 `2026-12-24T10:04:41.55Z`，前移 ~19.7 小时，静默重发布）；playing = 37,207（前序 43,693，-14.8%）；visits = 51,675,014（前序 49,231,800，+4.9%）；favoritedCount = 189,332（前序 184,560，+2.6%，持续创新高）。description 仍只有 5 旧章节 + 1 🏜️ NEW 沙漠地产章节，无新 NEW 章节。
+- B 段 WebSearch（7d 窗口）：**重大发现 — Santa's Workshop 活动**（UPD + Santa's Workshop，12-24 21:33 UTC 开始 = 北京时间 12-25 05:33，至 1-7 结束）。shivam-das.online（12-24 更新）与官方 Roblox 活动 listing 交叉确认：北极数据中心 + 4 个礼物车间 + 驯鹿员工 + 读丢失信件 + 摇铃 4 个铃铛拿独占奖励 + 街上遇圣诞老人领编号独占部件。C 段触发建页。
+- C 段触发：已建 `app/santas-workshop/page.tsx`（正文 ~1389 词全绿，6 个 FAQ，FAQPage JSON-LD，canonical /santas-workshop，title 52 字符，description 143 字符）；sitemap.ts 加路由 priority 0.9 daily；lib/site.ts currentUpdate 改为 "Santa's Workshop"，Progression 组加 /santas-workshop 导航；/updates 加 12-24 章节 + 改首条 FAQ description（138→134）。deploy-cf.mjs 首次被 /santas-workshop description 178 字符拦截，缩到 143 后重跑全绿（17 页 0 below floor，SEO 全过，CF Pages 直传成功，/ + /codes + /sitemap.xml + /robots.txt 全 200，IndexNow 17 URL HTTP 200）；git 清代理后 push 成功（028d7f6）。
+- 部署：有代码改动 → 跑 deploy-cf.mjs 全绿；git push 成功（028d7f6，credential.username=qqarlen）。
+- 观察：①CCU 37.2K 回落 -14.8%（Santa's Workshop 12-25 05:33 北京时间上线前夜），活动窗口 2 周（12-24 → 1-7），盯活动结束后官方 description 是否收编；②favorited 189.3K 持续创新高（+2.6%）；③Santa's Workshop 是首个跨节假日窗口的活动（2 周 vs Rocket Program 39 小时），下一波码（XMAS/SCL/HOLIDAY）概率高；④description 无新 NEW 章节，Santa's Workshop 仍在活动 listing 阶段；⑤SendMessage(main) 与 send_automation_result 可用性待确认。
+- SendMessage(main) 与 send_automation_result 在本环境不可用（非 team 会话，同 12-13 起记录），简报以最终回复文本形式输出。
+
+### 本条基线（供下次 diff）
+name=`Build an AI` | updated=`2026-12-25T05:49:12.863Z` | playing=37207 | visits=51675014 | favorited=189332 | active codes=7 | Santa's Workshop live (Dec 24 21:33 UTC → Jan 7 19:00 UTC)
