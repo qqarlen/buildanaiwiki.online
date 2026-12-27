@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-26",
+  "lastChecked": "2026-12-27",
   "active": [
     {
       "code": "20KCCU",
@@ -48,9 +48,9 @@
       "reward": "Marble statue of your own avatar",
       "added": "2026-12-15",
       "sources": ["beebom", "dexerto", "claimcodes", "stealthygaming"],
-      "consensus": "4 independent sources (Beebom Dec 15, Dexerto Dec 15, ClaimCodes Dec 15, StealthyGaming) list as active with matching reward; CCU milestone code. Dec 25 sweep: beebom Dec 15 lists all 7; games.gg Dec 22 and dexerto Dec 15 confirm 80KCCU (games.gg writes DESERT/SANDSTORM 15min, dexerto 15min — single-source drift vs beebom/robloxtools 10min, no flip); newgamescout Dec 17 still marks all 7 'may have expired' (negative evidence, no flip); stealthygaming Dec 24 confirms 80KCCU. No new codes; 80KCCU remains the newest."
+      "consensus": "4 independent sources (Beebom Dec 15, Dexerto Dec 15, ClaimCodes Dec 15, StealthyGaming) list as active with matching reward; CCU milestone code. Dec 27 sweep: beebom Dec 15 lists all 7; games.gg Dec 22 and dexerto Dec 15 confirm 80KCCU (both write DESERT/SANDSTORM 15min — single-source drift vs beebom/robloxtools 10min, no flip); eurogamer Dec 22 (5 codes, DESERT/SANDSTORM 15min) and funsoft Dec 22 (7 codes, DESERT/SANDSTORM 15min) also confirm 80KCCU; newgamescout Dec 27 (revised) lists all 7 as active but unverified (citing Roblox Den, PocketTactics, Beebom); stealthygaming Dec 24 confirms 80KCCU. No new codes; 80KCCU remains the newest."
     }
   ],
   "expired": [],
-  "notes": "Code system launched around 8 December 2026 — no expired codes recorded yet. Codes are case-sensitive. Redeem via Settings (M) > GAME > Enter a code > REDEEM. 80KCCU (Dec 15) is the newest CCU-milestone code, confirmed by four independent trackers as of 16 December."
+  "notes": "Code system launched around 8 December 2026 — no expired codes recorded yet. Codes are case-sensitive. Redeem via Settings (M) > GAME > Enter a code > REDEEM. 80KCCU (Dec 15) is the newest CCU-milestone code, confirmed by four independent trackers as of 16 December. DESERT/SANDSTORM duration split: beebom/robloxtools write 10min, games.gg/dexerto/eurogamer/funsoft/newgamescout write 15min — historical decision keeps 10min; no flip unless ≥2 sources turn the other way. Mystery event 'Something new' (Dec 26 17:00 UTC → Dec 28 08:00 UTC, 193K interested) is still unrevealed; next code wave likely at 100KCCU/200KCCU milestone or new NEW section in official description."
 }
