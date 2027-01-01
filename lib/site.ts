@@ -22,7 +22,7 @@ export const SITE = {
     groupUrl: "",
     discordUrl: "",
     released: "November 14, 2026",
-    currentUpdate: "Santa's Workshop",
+    currentUpdate: "Space Data Center",
     placeId: 125668991074299,
     universeId: 10776505075,
   },
