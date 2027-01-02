@@ -6,19 +6,19 @@ import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
 import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
-  title: "Build an AI Updates: December 2026 Patch",
+  title: "Build an AI Updates: New Year 2027 & Quantum Factory",
   description:
-    "All December 2026 Build an AI updates: the code launch, heat rebalance, storage gate, Rocket Program event and the seven listed codes.",
+    "Build an AI updates: New Year 2027 event (fireworks, crate, disco ball), Quantum Factory due Jan 2, Rocket Program, Space Data Center and seven active codes.",
   alternates: { canonical: "/updates" },
 };
 
 const FAQS = [
-  { q: "What is the latest Build an AI update?", a: <>The developer's Roblox listing adds &quot;UPD + Santa's Workshop&quot; on December 24, 2026: a North Pole data center with four gift-machine halls, elves, lost letters, four bells and Santa's numbered street parts, running until January 7, 2027. The earlier official description update (December 12) advertised a desert land purchase, an architect and a crew that build your largest data center yet.</> },
+  { q: "What is the latest Build an AI update?", a: <>The New Year 2027 event launched on December 31 and runs until January 4, 2027: fireworks stand, 27 midnight shows, disco ball, party hats, New Year Crate and pack, and hireable astronauts. The next major update, <strong>Quantum Factory</strong>, is expected on January 2 at 17:00 UTC. Before that, the <Link href="/rocket-program">Rocket Program</Link> (Dec 19–21) and the <Link href="/santas-workshop">Santa's Workshop</Link> event (Dec 24 – Jan 7) are the most recent content additions.</> },
   { q: "What did the December 2026 balance patch change?", a: <>Documented changes: high-tier chips run hotter, cooling parts gained stronger stats, rebirth thresholds rose slightly, a task tier is gated behind more storage, the Neural Core got a small top-tier buff, three codes were added, and winter skins plus bug fixes shipped.</> },
   { q: "How did the patch change the meta?", a: <>A single-source wiki reports that glass-cannon builds went from top income but risky idle to unusable idle, while balanced builds got stronger. High-tier heat now needs high-tier cooling. Treat this as community-reported until more sources confirm it.</> },
   { q: "What are the new codes?", a: <>The December 11 wave added 40KCCU (2 GPU Crates), DESERT (2x Cash for 10 minutes) and SANDSTORM (2x Training for 10 minutes), agreed on by MrGuider and Pro Game Guides. The December 15 wave added 80KCCU (marble statue of your avatar), confirmed by four trackers (Beebom, Dexerto, ClaimCodes, StealthyGaming). The earlier three are 20KCCU (1 GPU Crate), GARAGE and OVERCLOCK, which one tracker flagged unconfirmed on December 10 — see the <Link href="/codes">codes page</Link> for the full source notes.</> },
   { q: "Did the patch change rebirth?", a: <>Cash thresholds were reported to rise by roughly five percent. Rebirth belongs to the garage-builder game&apos;s progression here; the AI v2/v3/v4 rebirth system people often mention belongs to the [HACK] game.</> },
-  { q: "When is the next update?", a: <>The game received updates on December 9, 11 and 12, 2026, so the current cadence is fast. The official Roblox page and the developer&apos;s Discord announcements are the first places new versions appear.</> },
+  { q: "When is the next update?", a: <>The next major update is <strong>Quantum Factory</strong>, expected on January 2, 2027 at 17:00 UTC, turning your large warehouse into a factory line for hand-assembling quantum computers. It requires the large warehouse and Gen&nbsp;7 but no rocket. After that, the official Roblox event page and the developer's Discord are the first places new versions appear.</> },
 ];
 
 export default function UpdatesPage() {
@@ -36,9 +36,35 @@ export default function UpdatesPage() {
       <article className="prose-bai mt-8">
         <p>
           This page tracks changes to the garage-builder game by dog go brrrrr. Because the game launched on
-          November 14, 2026, there is only a short update history — but December already brought the code
-          system, a balance patch and a desert expansion. Each entry below states its source strength; a
-          single community wiki is labelled as such.
+          November 14, 2026, there is only a short update history — but December brought the code
+          system, a balance patch, a desert expansion, a Rocket Program and a Space Data Center, and
+          January opens with a New Year event and the upcoming Quantum Factory. Each entry below states
+          its source strength; a single community wiki is labelled as such.
+        </p>
+
+        <h2>January 2 (expected) — Quantum Factory update</h2>
+        <p>
+          Games.gg reports that the next major update is <strong>Quantum Factory</strong>, scheduled for
+          January 2, 2027 at 17:00 UTC. The update turns your large warehouse into a factory production
+          line where you hand-assemble quantum computers. It requires the large warehouse and Gen&nbsp;7,
+          but no rocket. No new codes have been announced for this update yet. If codes arrive with it,
+          the <Link href="/codes">codes page</Link> will reflect them within a day.
+        </p>
+
+        <h2>December 31 — New Year 2027 event (live through January 4)</h2>
+        <p>
+          The developer added a New Year 2027 event on December 31 at 00:15 UTC, running until
+          January 4 at 08:00 UTC. Contents confirmed by KodeGG and Games.gg:
+          <strong>fireworks</strong> (Roman candles, firework boxes, confetti cannons, and a shell that
+          writes &ldquo;2027&rdquo; in the sky) purchasable with in-game Cash at the new fireworks stand
+          outside your building; <strong>27 midnight shows</strong>, one for each midnight around the
+          world, starting December 31 at 10:00 UTC; a <strong>giant disco ball</strong> for your ceiling;
+          <strong>party hats</strong> available from December 31; <strong>New Year Crate and Pack</strong>{" "}
+          (2027 servers, midnight gold racks, and a two-story frame with 12 graphics cards); and
+          <strong>astronauts</strong> you can hire on the CREW tab to rack, cable and start servers on
+          your space station. A free gift of fireworks and a 2027 plaque is awarded if you ship your
+          first AI model and play on December 31 or January 1. Gen&nbsp;10 and Gen&nbsp;11 can now earn
+          an A grade in space. No new codes were issued with this event.
         </p>
 
         <h2>December 26 — Rocket Program confirmed in the official description</h2>
